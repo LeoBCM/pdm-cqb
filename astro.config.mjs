@@ -19,7 +19,7 @@ export default defineConfig({
   },
   {
     provider: fontProviders.fontsource(),
-    name: "Alef",
+    name: "DM Sans",
     cssVariable: "--alef"
   }],
 

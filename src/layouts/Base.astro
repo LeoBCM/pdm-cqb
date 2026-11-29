@@ -1,5 +1,6 @@
 ---
 import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 import { Font } from "astro:assets";
 const pageTitle = "Portal Digital da Memória do Campus Quintino Bocaiúva";
@@ -9,7 +10,7 @@ const pageTitle = "Portal Digital da Memória do Campus Quintino Bocaiúva";
     <Font cssVariable="--bowlby" />
     <Font cssVariable="--alef" />
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0" />
   </head>
   <style is:global>
     html {
@@ -22,5 +23,6 @@ const pageTitle = "Portal Digital da Memória do Campus Quintino Bocaiúva";
   <body>
     <Header />
     <slot />
+    <Footer />
   </body>
 </html>
