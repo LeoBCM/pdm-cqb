@@ -2,7 +2,49 @@
 import Base from '../layouts/Base.astro';
 import Divider from '../components/Divider.astro';
 ---
+<style>
+  div {
+    margin-left: 1%;
+    margin-right: 1%;
+  }
+  h2 {
+    margin-left: 0%
+  }
+  a:link, a:visited {
+    text-decoration: underline;
+    color: #3c103c;
+  }
+  html.dark a:link, html.dark a:visited {
+      color: #ffd8e6;
+  }
+</style>
 <title>Sobre Nós | Portal Digital da Memória do Campus Quintino Bocaiúva</title>
 <Base>
   <h1>Sobre Nós</h1>
+  <h2 style="margin-left: 2%">Autores</h2>
+  <div style="display: flex">
+    <div style="flex: 1">
+      <h2>Isabela Coelho Machado</h2>
+      Servidora pública estadual concursada atuando na EPT desde 1995, Mestranda do Programa de Pós-Graduação em Educação Profissional e Tecnológica (ProfEPT). <br/>
+      e-mail: <a href="mailto:isabelacoelhomachado@gmail.com">isabelacoelhomachado@gmail.com</a> - <a href="https://lattes.cnpq.br/2875604413220569" target="_blank">Lattes</a> - <a href="http://www.linkedin.com/in/isabelacoelhomachado" target="_blank">LinkedIn</a>
+    </div>
+    <div style="flex: 1">
+      <h2>Rodrigo Cesar da Silva Magalhães</h2>
+      Doutor em História das Ciências e da Saúde (COC-FIOCRUZ), professor do Departamento de História do Colégio Pedro II e docente permanente do Programa de Pós-Graduação em Educação Profissional e Tecnológica (ProfEPT).
+      <br /> e-mail: <a href="mailto:rodrigo.magalhaes.1@cp2.edu.br">rodrigo.magalhaes.1@cp2.edu.br</a> - <a href="https://lattes.cnpq.br/2650050578266424">Lattes</a>
+    </div>
+  </div>
+  <h2 style="margin-left: 2%">Equipe técnica e de produção</h2>
+  <div style="display: flex">
+    <div style="flex: 1">
+      <h2>Leonardo Barbosa Coelho Machado</h2>
+      Técnico em Informática. Responsável pelo suporte técnico, estruturação digital e desenvolvimento das soluções tecnológicas aplicadas à organização e acessibilidade deste ambiente virtual.
+      <br /> e-mail: <a href="mailto:leonardocoelhomachado@gmail.com">leonardocoelhomachado@gmail.com</a> - <a href="https://github.com/LeoBCM">GitHub</a>
+    </div>
+    <div style="flex: 1">
+      <h2>Laís Coelho Machado</h2>
+      Fotógrafa. Responsável pelos registros contemporâneos do Campus Quintino Bocaiúva, contribuindo para a documentação visual e o diálogo entre memória e atualidade na galeria do acervo.
+      <br /> e-mail: <a href="lcmfotografia@outlook.com">lcmfotografia@outlook.com</a> - <a href="instagram.com/lcm_fotografia" target="_blank">Instagram</a>
+    </div>
+  </div>
 </Base>

@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import { Font } from 'astro:assets';
+import { Image } from 'astro:assets';
+import Livro from '../assets/livro.jpg';
+import Dissert from '../assets/dissert.jpg';
 ---
 <style>
   h1 span {
@@ -8,10 +11,87 @@ import { Font } from 'astro:assets';
     font-size: 20pt;
     font-weight: Bold;
     margin-bottom: 0%;
+    margin-left: 0%;
+  }
+  div {
+    display: flex;
+  }
+  .campus {
+    display: block;
+    flex: 2;
+  }
+  .livros {
+    display: flex;
+    flex: 2;
+    flex-direction: row;
+  }
+  .livro {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-left: 2%;
+  }
+  .livro a {
+    margin-top: auto;
+  }
+  .texto {
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+  img {
+    height: 70vh;
+    width: auto;
+    bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  h2 {
+    text-align: center;
+  }
+  h3 {
+    text-align: center;
+  }
+  video {
+    margin-top: 2%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2%;
+    min-width: 60%;
+    max-width: 80%;
+    max-height: 30%;
+  }
+  left {
+    flex: auto;
+  }
+  right {
+    text-align: right;
   }
 </style>
 <title>Portal Digital da Memória do Campus Quintino Bocaiúva</title>
 <Base>
   <h1><span>Portal Digital da Memória do</span> <br />
   Campus Quintino Bocaiúva</h1>
+  <h2 style="text-align: left">Memória, História e Educação Profissional</h2>
+  <div class="texto">Este portal é destinado a reunir produções acadêmicas e documentos históricos que investigam a trajetória do Campus Quintino Bocaiúva e suas relações com a Educação Profissional e Tecnológica (EPT). Por meio de recursos audiovisuais, mapas, documentos de época e pesquisas recentes, o site busca democratizar o acesso à história institucional e fomentar novas reflexões sobre o ensino técnico e tecnológico.</div>
+      <div class="campus">
+        <h2>Conheça o campus</h2>
+        <h3>Visão aérea do Campus Quintino Bocaiúva hoje</h3>
+        <video loading="lazy" autoplay loop><source src="../../public/campus.mp4" type="video/mp4" />Your browser does not support the video tag.</video>
+      </div>
+      <div class="livros">
+        <div class="livro">
+          <h2>Livro Virtual</h2>
+          <h3>"A Escola Quinze de Novembro em 1926"</h3>
+          <a href="https://heyzine.com/flip-book/8ff93e4683.html" target="_blank">
+            <Image src={Livro} alt="Capa do Livro Virtual: A Escola Quinze de Novembro Em 1926" />
+          </a>
+        </div>
+        <div class="livro">
+          <h2>Dissertação</h2>
+          <h3>"Orgulho e Preconceito: As relações do Campus Quintino Bocaiúva com a EPT"</h3>
+          <a href="" target="_blank">
+            <Image src={Dissert} alt="Capa da Dissertação: Orgulho e Preconceito: As relações do Campus Quintino Bocaiúva com a EPT" />
+          </a>
+        </div>
+      </div>
 </Base>

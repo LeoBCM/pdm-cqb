@@ -1,8 +1,29 @@
 ---
-import Base from './Base.astro'
-import Sidebar from '../components/Sidebar.astro'
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Sidebar from '../components/Sidebar.astro';
+import '../styles/global.css';
+import { Font } from "astro:assets";
+const pageTitle = "Portal Digital da Memória do Campus Quintino Bocaiúva";
 ---
-<Base>
-  <Sidebar />
-  <slot />
-</Base>
+<html>
+  <head>
+    <Font cssVariable="--bowlby" />
+    <Font cssVariable="--alef" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0" />
+  </head>
+  <style is:global>
+    html {
+      font-family: var(--alef);
+    }
+    h1 {
+      font-family: var(--bowlby);
+    }
+  </style>
+  <body>
+    <Header />
+    <Sidebar />
+    <slot />
+  </body>
+</html>

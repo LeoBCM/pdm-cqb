@@ -1,5 +1,6 @@
 ---
 import Linha from '../../layouts/Linha.astro'
+import Divider from '../../components/Divider.astro'
 import TextDivider from '../../components/TextDivider.astro'
 import { Image } from 'astro:assets'
 import JBS from '../../assets/joaobrasilsilvado.png'
@@ -10,11 +11,38 @@ import Dec987 from '../../assets/decreto987.png'
 import Dec1004 from '../../assets/decreto1004.png'
 ---
 <style>
+  .fide {
+    font-style: italic;
+    text-align: center;
+    font-size: 12pt;
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-bottom: 5%;
+  }
+  .colab {
+    font-weight: bold;
+    font-size: 14pt;
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+  .call {
+    font-size: 12pt;
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+  .space {
+    padding: 2%;
+  }
+  .footer {
+    margin-right: 10%;
+  }
   ul {
     list-style-type: none;
     margin-left: 6%;
+    margin-bottom: 2%;
   }
   .date {
+    margin-bottom: 0%;
     clear: both;
     margin-left: 4%;
     list-style-type: disc;
@@ -1051,10 +1079,22 @@ import Dec1004 from '../../assets/decreto1004.png'
   <ul class="date"><li>2 de Setembro</li></ul>
   <ul>
     <li>
-      <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/1988/decreto-96634-2-setembro-1988-447402-publicacaooriginal-1-pe.html">É promulgado o Decreto n° 96.634/1988.</a>
+      <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/1988/decreto-96634-2-setembro-1988-447402-publicacaooriginal-1-pe.html">DECRETO Nº 96.634, DE 2 DE SETEMBRO DE 1988</a>
     </li>
     <li>
-      É promulgado o Decreto n° 96.634/1988.
+      Ementa: "Dispõe sobre o Ministério da Habitação e do Bem-Estar Social - MBES, e dá outra providências."
+    </li>
+    <li>
+      Passou a FUNABEM à vinculação ao Ministério da Habitação e do Bem-Estar Social.
+    </li>
+  </ul>
+  <ul class="date"><li>5 de Outubro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm">CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL DE 1988</a>
+    </li>
+    <li>
+      Nós, representantes do povo brasileiro, reunidos em Assembléia Nacional Constituinte para instituir um Estado Democrático, destinado a assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, fundada na harmonia social e comprometida, na ordem interna e internacional, com a solução pacífica das controvérsias, promulgamos, sob a proteção de Deus, a seguinte CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL.
     </li>
   </ul>
   <div id="1989"><TextDivider>1989</TextDivider></div>
@@ -1153,21 +1193,483 @@ import Dec1004 from '../../assets/decreto1004.png'
     </li>
   </ul>
   <div id="1994"><TextDivider>1994</TextDivider></div>
+  <ul class="date"><li>26 de Abril</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-19870-1994-rio-de-janeiro-constitui-sem-aumento-de-despesa-o-grupo-de-trabalho-que-menciona">DECRETO Nº 19.870, DE 26 DE ABRIL DE 1994</a>
+    </li>
+    <li>
+      Ementa: "CONSTITUI, sem aumento de despesa, o Grupo de Trabalho que menciona."
+    </li>
+    <li>
+      O Grupo de Trabalho estava vinculado à Governadoria do Estado do Rio de Janeiro para avaliar as políticas de atendimento à criança e ao adolescente e orientar a implementação do Estatuto da Criança e do Adolescente (ECA)
+    </li>
+  </ul>
+  <ul class="date"><li>8 de Setembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-20487-1994-rio-de-janeiro-dispoe-sobre-o-reordenamento-institucional-dos-orgaos-estaduais-responsaveis-pela-execucao-das-medidas-especificas-de-protecao-previstas-no-estatuto-da-crianca-e-do-adolescente-lei-n%C2%BA-8069-90-e-da-outras-providencias">DECRETO Nº 20.487, DE 08 DE SETEMBRO DE 1994</a>
+    </li>
+    <li>
+      Ementa: "DISPÕE sobre o reordenamento institucional dos órgãos estaduais responsáveis pela execução das medidas específicas de proteção previstas no Estatuto da Criança e do Adolescente (Lei nº 8069/90), e dá outras providencias."
+    </li>
+    <li>
+      "1 - Coordenadoria do Complexo de Quintino - Secretaria Extraordinária de Programas Especiais;"
+    </li>
+  </ul>
+  <ul class="date"><li>30 de Setembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-20673-1994-rio-de-janeiro-institui-sem-aumento-de-despesa-a-coordenadoria-geral-de-acoes-especificas-de-protecao-a-crianca-e-ao-adolescente-cogeap-e-da-ou-tras-providencias">DECRETO Nº 20.673, DE 30 DE SETEMBRO DE 1994</a>
+    </li>
+    <li>
+      Ementa: "INSTITUI, sem aumento de despesa, a Coordenadoria Geral de Ações Específicas de Proteção à Criança e ao Adolescente - COGEAP e dá ou­tras providências."
+    </li>
+    <li>
+      "Lista as unidades e serviços sob a batuta da COGEAP"
+    </li>
+  </ul>
   <div id="1995"><TextDivider>1995</TextDivider></div>
+  <ul class="date"><li>1° de Janeiro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/1995/medidaprovisoria-813-1-janeiro-1995-377320-publicacaooriginal-171167-pe.html">MEDIDA PROVISÓRIA No 813, DE 1 DE JANEIRO DE 1995.</a>
+    </li>
+    <li>
+      Ementa: "Dispõe sobre a organização da Presidência da República e dos Ministérios, e dá outras providências."
+    </li>
+    <li>
+      EXTINÇÃO DA FCBIA - MP REEDITADA PELA MPV 886 DE 30/01/95; 931, DE 01/03/1995; 962, DE 30/03/1995; 987 , DE 28/04/1995; 1.015, DE 26/05/1995; 1.038, DE 27/06/1995; 1.063, DE 27/07/1995; 1.090, DE 25/08/1995, 1.122, DE 22/09/1995; 1.154, DE 24/10/1995; 1.190, DE 23/11/1995; REEDITADA E REVOGADA PELA 1.226, DE 14/12/1995; 1.263, DE 12/01/1996; 1.302, DE 09/02/1996; 1.342, DE 12/03/1996; 1.384, DE 11/04/1996; 1.450, DE 10/05/1996; 1.498, DE 07/06/1996; 1.498-19, DE 09/07/1996; 1.498-20, DE 08/08/1996; 1.498-21, DE 05/09/1996; 1.498-22, DE 02/10/1996; 1.498-23, DE 31/10/1996; 1.498-24, DE 29/11/1996; REVOGADA E REEDITADA PELA MPV 1.549, DE 18/12/1996; 1.549-26, DE 16/01/1997; 1.549-27, DE 14/02/1997; 1.549-28, DE 14/03/1997; 1.549-29, DE 15/04/1997; 1.549-30, DE 15/05/1997; 1.549-31, DE 13/06/1997; 1.549-32, DE 11/07/1997; 1.549-33, DE 12/08/1997; 1.549-34, DE 11/09/1997; 1.549-35, DE 09/10/1997; 1.549-36, DE 06/11/1997; 1.549-37, DE 04/12/1997; 1.549-38, DE 31/12/1997; 1.549-39, DE 29/01/1998; 1.549-40, DE 26/02/1998; 1.642-41, DE 13/03/1998; REVOGADA E REEDITADA PELA MPV 1.651-42, DE 07/04/1998; 1.651-43, DE 05/05/1998; CONVERTIDA NA LEI 9.649, DE 27/05/1998.
+    </li>
+  </ul>
+  <ul class="date"><li>15 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leis.org/estaduais/rj/rio-de-janeiro/lei/decreto/1995/21347/decreto-n-21347-1995-dispoe-sobre-a-estrutura-do-gabinete-civil-da-governadoria-do-estado-do-rio-de-janeiro-e-da-outras-providencias">DECRETO Nº 21.347, DE 15 DE MARÇO DE 1995</a>
+    </li>
+    <li>
+      Ementa: "DISPÕE sobre a estrutura do Gabinete Civil da Governadoria do Estado do Rio de Janeiro e dá outras providências."
+    </li>
+    <li>
+      Fica incorporada à estrutura do Gabinete Civil da Governadoria do estado do Rio de Janeiro, juntamente com seus cargos, pessoal e acervo existentes, a Coordenadoria Geral de Ações Especificas de Proteção à Criança e ao Adolescente - COGEAP
+    </li>
+  </ul>
+  <ul class="date"><li>8 de Novembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-21752-1995-rio-de-janeiro-institui-sem-aumento-de-despesas-o-centro-de-educacao-integral-do-estado-do-rio-de-janeiro-cei-e-da-outras-providencias">DECRETO Nº 21.752, DE 08 DE NOVEMBRO DE 1995</a>
+    </li>
+    <li>
+      Ementa: "INSTITUI, SEM AUMENTO DE DESPESAS, O CENTRO DE EDUCAÇÃO INTEGRAL DO ESTADO DO RIO DE JANEIRO - CEI E DA OUTRAS PROVIDÊNCIAS."
+    </li>
+    <li>
+      "O Centro de Educação Integral do Estado do Rio de Janeiro - CEI funcionará no Complexo Piloto de Quintino com a estrutura da Coordenadoria Geral de Ações Específi­cas de Proteção à Criança e ao Adolescente - COGEAP, insti­tuída no Decreto 20.673 de 30 de setembro de 1994."
+    </li>
+  </ul>
+  <ul class="date"><li>12 de Dezembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.faetec.rj.gov.br/divrh/images/docs/edital_1996_doce_admi.pdf">Edital 1995-1996</a>
+    </li>
+    <li>
+      Ementa: "Concurso Público para Preenchimento de Vagas em Diversos Cargos do Centro de Educação Integral - CEI."
+    </li>
+    <li>
+      "Lista as unidades e serviços sob a batuta da COGEAP"
+    </li>
+  </ul>
   <div id="1996"><TextDivider>1996</TextDivider></div>
+  <ul class="date"><li>16 de Janeiro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/lei-ordinaria-n-2518-1996-rio-de-janeiro-regulamenta-o-inciso-xii-do-artigo-308-da-constituicao-do-estado-do-rio-de-janeiro-que-estabelece-eleicoes-diretas-para-as-direcoes-das-instituicoes-de-ensino-mantidas-pelo-poder-publico-com-a-participacao-da-comunidade-escolar">LEI Nº 2518, DE 16 DE JANEIRO DE 1996.</a>
+    </li>
+    <li>
+      Ementa: "REGULAMENTA O INCISO XII DO ARTIGO 308 DA CONSTITUIÇÃO DO ESTADO DO RIO DE JANEIRO QUE ESTABELECE ELEIÇÕES DIRETAS PARA AS DIREÇÕES DAS INSTITUIÇÕES DE ENSINO MANTIDAS PELO PODER PÚBLICO COM A PARTICIPAÇÃO DA COMUNIDADE ESCOLAR."
+    </li>
+    <li>
+      Eleições diretas para diretor e adjunto
+    </li>
+  </ul>
+  <ul class="date"><li>9 de Fevereiro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-22011-1996-rio-de-janeiro-transfere-os-orgaos-que-menciona-e-da-outras-providencias">DECRETO Nº 22.011, DE 09 DE FEVEREIRO DE 1996</a>
+    </li>
+    <li>
+      Ementa: "TRANSFERE os órgãos que menciona e dá outras providências."
+    </li>
+    <li>
+      Transferiu a Fundação de Apoio à Escola Pública (FAEP) e outras estruturas para a Secretaria de Estado de Ciência e Tecnologia do Rio de Janeiro.
+    </li>
+    <li>
+      Transfere a FAEP e as Escolas Técnicas Estaduais para a Secretaria de Estado de Ciência e Tecnologia, ficando as escolas vinculadas diretamente à FAEP juntamente com seus cargos comissionados, dotações orçamentárias e demais infra-estruturas, além do fato dos servidores das Escolas Técnicas ficarem vinculados à Secretaria de Educação, à disposição da FAEP, sendo que o controle de pessoal continuaria sob a responsabilidade da Secretaria de Estado de Educação até que se concretizasse todo o processo de transferência. Foi transferido também o CEI (Centro de Educação Integral do Estado do Rio de Janeiro) do Gabinete Civil da üovernadoria do Estado para a FAEP. Esse decreto marcou uma reestruturação importante na área da educação técnica fluminense, transferindo escolas estaduais como a E.T.E. Ferreira Vianna e a E.T.E. Juscelino Kubitschek para a vinculação à FAEP.
+    </li>
+  </ul>
+  <ul class="date"><li>6 de Maio</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-22161-1996-rio-de-janeiro-cria-a-unidade-escola-que-menciona-situada-no-centro-de-educacao-integral-cei">É assinado o Decreto nº. 22.161.</a>
+    </li>
+    <li>
+      Ementa: "Cria a Unidade Escolar que menciona, situada no Centro de Educalçao Integral-CEI."
+    </li>
+    <li>
+      Cria a Escola Técnica Estadual Repúbica - ETER no CEI Quintino, subordinado à FAEP.
+    </li>
+  </ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-22162-1996-rio-de-janeiro-cria-a-unidade-escolar-que-menciona-situada-no-centro-de-educacao-integral-cei">É assinado o Decreto nº. 22.162.</a>
+    </li>
+    <li>
+      Ementa: "Cria a Unidade Escolar que menciona, situada no Centro de Educalçao Integral-CEI."
+    </li>
+    <li>
+      Cria a Escola de Motorista do CEI RJ, subordinado à FAEP.
+    </li>
+  </ul>
+  <ul class="date"><li>11 de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-22331-1996-rio-de-janeiro-transfere-para-a-secretaria-de-estado-de-educacao-os-cargos-criados-no-quadro-de-pessoal-da-fundacao-de-apoio-a-escola-publica-faep-pela-lei-n%C2%BA-2162-de-29-de-setembro-de-1993-e-da-outras-providencias">É assinado o Decreto nº. 22.331.</a>
+    </li>
+    <li>
+      Ementa: "Transfere para a Secretaria de Estado de Educação os cargos criados no Quadro de Pessoal da Fundação de Apoio à Escola Pública FAEP, pela Lei nº 2.162, de 29 de setembro de 1993, e dá outras providências."
+    </li>
+  </ul>
+  <ul class="date"><li>27 de Agosto</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret_sn/1996/decreto-46428-27-agosto-1996-590805-publicacaooriginal-115897-pe.html">É assinado o Decreto (Revogado pelo Decreto nº 11.252, de 2022).</a>
+    </li>
+    <li>
+      Ementa: "Encerra os trabalhos de inventariança da extinta Fundação Centro Brasileiro para a Infância e Adolescência-FCBIA."
+    </li>
+    <li>
+      Encerra os trabalhos de inventariança da extinta Fundação Centro Brasileiro para a Infância e Adolescência (FCBIA). Esse decreto é importante pois representa o encerramento formal das atividades da inventariança da FCBIA, finalizando um processo iniciado com a sua extinção.
+    </li>
+  </ul>
+  <ul class="date"><li>20 de Dezembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/LEIS/L9394.htm">É promulgada a Lei nº. 9.394.</a>
+    </li>
+    <li>
+      Ementa: "Lei de Diretrizes e Bases da Educação Nacional"
+    </li>
+  </ul>
   <div id="1997"><TextDivider>1997</TextDivider></div>
+  <ul class="date"><li>17 de Abril</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/decreto/d2208.htm">É promulgado o Decreto nº. 2.208.</a>
+    </li>
+    <li>
+      Ementa: "Regulamenta o § 2 º do art. 36 e os arts. 39 a 42 da Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional."
+    </li>
+    <li>
+      Separou o ensino técnico profissional do propedêutico.
+    </li>
+  </ul>
+  <ul class="date"><li>10 de Junho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/lei-ordinaria-n-2735-1997-rio-de-janeiro-altera-a-lei-n-1176-de-21-de-julho-de-1987-dispoe-sobre-o-quadro-permanente-de-pessoal-da-fundacao-de-apoio-a-escola-tecnica-do-estado-do-rio-de-janeiro-faetec-e-da-outras-providencias">É promulgada a Lei nº. 2.735.</a>
+    </li>
+    <li>
+      Ementa: "Altera A Lei Nº 1176 , De 21 De Julho De 1987, dispõe sobre o quadro permanente de pessoal da Fundação De Apoio À Escola Técnica Do Estado Do Rio De Janeiro - Faetec e dá outras providências."
+    </li>
+    <li>
+      Alterou a denominação da FAEP para FAETEC e estruturou seu quadro de pessoal.
+    </li>
+  </ul>
+  <ul class="date"><li>1° de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://unesdoc.unesco.org/ark:/48223/pf0000116114_por">Declaração de Hamburgo</a>
+    </li>
+    <li>
+      A Declaração de Hamburgo sobre Aprendizagem de Adultos foi elaborada em 1997, durante a V Conferência Internacional de Educação de Adultos, e estabelece a importância da educação de adultos para o século XXI, promovendo o desenvolvimento sustentável, a democracia, a igualdade de gênero e a construção da paz.
+    </li>
+  </ul>
   <div id="1998"><TextDivider>1998</TextDivider></div>
+  <ul class="date"><li>26 de Junho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-24415-1998-rio-de-janeiro-altera-e-consolida-o-estatuto-da-fundacao-de-apoio-a-escola-tecnica-faetec">É promulgado o Decreto nº. 24.415.</a>
+    </li>
+    <li>
+      Ementa: "Altera e consolida o Estatuto da Fundação de Apoio à Escola Técnica FAETEC."
+    </li>
+  </ul>
   <div id="2000"><TextDivider>2000</TextDivider></div>
+  <ul class="date"><li>19 de Dezembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/leis/L10097.htm">É promulgada a Lei nº. 10.097.</a>
+    </li>
+    <li>
+      Ementa: "Altera dispositivos da Consolidação das Leis do Trabalho – CLT, aprovada pelo Decreto-Lei no 5.452, de 1o de maio de 1943."
+    </li>
+    <li>
+      Essa lei é base do Programa Jovem Aprendiz e dialoga diretamente com o papel social da EPT ao inserir jovens no mundo do trabalho com formação técnico-profissional.
+    </li>
+  </ul>
   <div id="2002"><TextDivider>2002</TextDivider></div>
+  <ul class="date"><li>18 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-30938-2002-rio-de-janeiro-cria-o-instituto-superior-de-tecnologia-em-ciencias-da-computacao-do-municipio-do-rio-de-janeiro">É promulgado o Decreto nº. 30.938.</a>
+    </li>
+    <li>
+      Ementa: "Cria o Instituto Superior de Tecnologia em Ciências Da Computação do Município do Rio de Janeiro."
+    </li>
+    <li>
+      Cria o Instituto Superior De Tecnologia Em Ciências Da Computação - ISTCC-RJ.
+    </li>
+  </ul>
+  <ul class="date"><li>5 de Abril</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/lei-ordinaria-n-3808-2002-rio-de-janeiro-altera-a-natureza-juridica-da-fundacao-de-apoio-a-escola-tecnica-do-estado-do-rio-de-janeiro-faetec-o-regime-de-pessoal-de-seus-servidores-e-da-outras-providencias">É promulgada a Lei nº. 3.808.</a>
+    </li>
+    <li>
+      Ementa: "Altera a natureza jurídica da Fundação De Apoio À Escola Técnica Do Estado Do Rio De Janeiro - FAETEC, o regime de pessoal de seus servidores e dá outras providências."
+    </li>
+    <li>
+      Institui o regime estatutário para todos os servidores.
+    </li>
+  </ul>
+  <ul class="date"><li>9 de Novembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Decreto/D11252.htm">É promulgado o Decreto nº. 11.252.</a>
+    </li>
+    <li>
+      Ementa: "Declara a revogação, para os fins do disposto no art. 16 da Lei Complementar nº 95, de 26 de fevereiro de 1998, de decretos normativos."
+    </li>
+    <li>
+      O inciso XXXVIII revoga o Decreto de 27 de agosto de 1996, que encerrou os trabalhos de inventariança da extinta Fundação Centro Brasileiro para a Infância e Adolescência (FCBIA).
+    </li>
+  </ul>
   <div id="2004"><TextDivider>2004</TextDivider></div>
+  <ul class="date"><li>1° de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-35776-2004-rio-de-janeiro-da-nova-redacao-ao-art-9-do-decreto-n-24415-de-26-de-junho-de-1998-e-da-outras-providencias">É promulgado o Decreto nº. 35.776. (Revogado pelo Decreto nº 42327/2010)</a>
+    </li>
+    <li>
+      Ementa: "Dá nova redação ao art. 9º do Decreto nº 24.415, de 26 de junho de 1998, e dá outras providências."
+    </li>
+    <li>
+      Alterou a composição e funcionamento do Conselho Superior da FAETEC.
+    </li>
+  </ul>
+  <ul class="date"><li>23 de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5154.htm">É promulgado o Decreto nº. 5.154.</a>
+    </li>
+    <li>
+      Ementa: "Regulamenta o § 2º do art. 36 e os arts. 39 a 41 da Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, e dá outras providências."
+    </li>
+  </ul>
   <div id="2005"><TextDivider>2005</TextDivider></div>
+  <ul class="date"><li>18 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-37100-2005-rio-de-janeiro-cria-o-centro-universitario-estadual-da-zona-oeste-uezo-e-da-outras-providencias">É promulgado o Decreto nº. 37.100</a>
+    </li>
+    <li>
+      Ementa: "Cria o Centro Universitário Estadual da Zona Oeste - UEZO e dá outras providências."
+    </li>
+  </ul>
+  <ul class="date"><li>17 de Novembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-38533-2005-rio-de-janeiro-da-nova-redacao-aos-artigos-1%C2%BA-e-2%C2%BA-do-decreto-n%C2%BA-37100-de-18-de-marco-de-2005-e-da-outras-providencias">É promulgado o Decreto nº. 38.533</a>
+    </li>
+    <li>
+      Ementa: "Dá nova redação aos artigos 1º e 2º do Decreto nº 37.100, de 18 de março de 2005 e dá outras providências."
+    </li>
+    <li>
+      Altera os artigos 1º e 2º do Decreto nº 37.100/2005 (criador da UEZO) e reafirma a vinculação do Centro Universitário Estadual da Zona Oeste à FAETEC. Esse decreto reafirma a especialização da UEZO em educação tecnológica e define os seis institutos superiores de tecnologia que a compõem inicialmente — como os de construção naval, fármacos e biotecnologia.
+    </li>
+  </ul>
   <div id="2008"><TextDivider>2008</TextDivider></div>
+  <ul class="date"><li>16 de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11741.htm">LEI Nº 11.741, DE 16 DE JULHO DE 2008.</a>
+    </li>
+    <li>
+      Ementa: "Altera dispositivos da Lei no 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, para redimensionar, institucionalizar e integrar as ações da educação profissional técnica de nível médio, da educação de jovens e adultos e da educação profissional e tecnológica."
+    </li>
+    <li>
+      Passou a empregar expressamente a formulação "Educação Profissional e Tecnológica" na redação do art. 39 e dispositivos correlatos da LDB, articulando-a às dimensões do trabalho, da ciência e da tecnologia.
+    </li>
+  </ul>
+  <ul class="date"><li>29 de Dezembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm">É promulgada a Lei nº. 11.892</a>
+    </li>
+    <li>
+      Ementa: "Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências."
+    </li>
+  </ul>
   <div id="2009"><TextDivider>2009</TextDivider></div>
+  <ul class="date"><li>16 de Janeiro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/lei-ordinaria-n-5380-2009-rio-de-janeiro-dispoe-sobre-a-fundacao-centro-universitario-estadual-da-zona-oeste-uezo-e-da-outras-providencias">É promulgada a Lei nº. 5.380</a>
+    </li>
+    <li>
+      Ementa: "Dispõe Sobre a Fundação Centro Universitário Estadual da Zona Oeste - Uezo e dá outras providências."
+    </li>
+  </ul>
+  <ul class="date"><li>18 de Dezembro</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/lei-ordinaria-n-5597-2009-rio-de-janeiro-institui-o-plano-estadual-de-educacao-pee-rj-e-da-outras-providencias">É promulgada a Lei nº.  5.597</a>
+    </li>
+    <li>
+      Ementa: "Institui o Plano Estadual De Educação - PEE/RJ, e dá outras providências."
+    </li>
+  </ul>
   <div id="2010"><TextDivider>2010</TextDivider></div>
+  <ul class="date"><li>3 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-42327-2010-rio-de-janeiro-altera-e-consolida-o-estatuto-da-fundacao-de-apoio-a-escola-tecnica-do-estado-do-rio-de-janeiro-a-faetec-e-da-outras-providencias">É promulgado o Decreto nº. 42.327</a>
+    </li>
+    <li>
+      Ementa: "Altera e consolida o Estatuto da Fundação de Apoio à Escola Técnica do Estado do Rio de Janeiro - FAETEC e dá outras providências."
+    </li>
+    <li>
+      Estatuto da Fundação de Apoio à Escola Técnica do Estado do Rio de Janeiro - FAETEC
+    </li>
+  </ul>
   <div id="2011"><TextDivider>2011</TextDivider></div>
+  <ul class="date"><li>9 de Junho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12417.htm">É promulgada a Lei nº. 12.417</a>
+    </li>
+    <li>
+      Ementa: "Declara Nilo Peçanha Patrono da Educação Profissional e Tecnológica."
+    </li>
+    <li>
+      Declara Nilo Peçanha Patrono da Educação Profissional e Tecnológica.
+    </li>
+  </ul>
+  <div id="2013"><TextDivider>2013</TextDivider></div>
+  <ul class="date"><li>25 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/32b7447f2711840f8325769400565091?OpenDocument">LEI Nº 6424, DE 25 DE MARÇO DE 2013</a>
+    </li>
+    <li>
+      Ementa: "ALTERA A LEI Nº 5597/2009, QUE "INSTITUI O PLANO ESTADUAL DE EDUCAÇÃO - PEE/RJ," E DÁ OUTRAS PROVIDÊNCIAS."
+    </li>
+    <li>
+      Transfere a ETETMP para a FAETEC; Garante a permanência dos ISEs na estrutura da FAETEC.
+    </li>
+    <li>
+      Norma submetida a ação de inconstitucionalidade - RI 0023985-66.2018.8.19.0000 (Item 4 dos Objetivos e Metas para a Educação Básica do Anexo).
+    </li>
+  </ul>
   <div id="2014"><TextDivider>2014</TextDivider></div>
+  <ul class="date"><li>27 de Junho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-44859-2014-rio-de-janeiro-estadual-de-educacao-profissional-e-tecnologica-do-estado-do-rio-de-janeiro-e-da-outras-providencias">É promulgado o Decreto nº. 44.859</a>
+    </li>
+    <li>
+      Ementa: "Estadual de Educação Profissional e Tecnológica do Estado do Rio De Janeiro e dá outras providências."
+    </li>
+  </ul>
   <div id="2020"><TextDivider>2020</TextDivider></div>
+  <ul class="date"><li>11 de Maio</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://leisestaduais.com.br/rj/decreto-n-47069-2020-rio-de-janeiro-altera-o-estatuto-da-fundacao-de-apoio-a-escola-tecnica-do-rio-de-janeiro-faetec-constante-no-anexo-unico-do-decreto-estadual-no-42-327-2010-e-da-outras-providencias#:~:text=ALTERA%20O%20ESTATUTO%20DA%20FUNDA%C3%87%C3%83O,2010%2C%20E%20D%C3%81%20OUTRAS%20PROVIDENCIAS.">É promulgado o Decreto nº. 47.069</a>
+    </li>
+    <li>
+      Ementa: "Estadual de Educação Profissional e Tecnológica do Estado do Rio De Janeiro e dá outras providências."
+    </li>
+  </ul>
   <div id="2022"><TextDivider>2022</TextDivider></div>
+  <ul class="date"><li>22 de Março</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12417.htm">É promulgada a Lei nº. 9.602</a>
+    </li>
+    <li>
+      Ementa: "Determina e promove a incorporação da Fundação Centro Universitário Estadual da Zona Oeste Pela Fundação Universidade do Estado do Rio De Janeiro e dá outras providências."
+    </li>
+    <li>
+      Determina a incorporação da Fundação UEZO pela UERJ.
+    </li>
+  </ul>
+  <ul class="date"><li>22 de Julho</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://iframe.leisestaduais.com.br/rj/lei-ordinaria-n-9809-2022-rio-de-janeiro-institui-o-sistema-estadual-de-ciencia-tecnologia-e-inovacao-do-estado-do-rio-de-janeiro-na-forma-que-menciona-e-da-outras-providencias">É promulgada a Lei Ordinária nº. 9.809</a>
+    </li>
+    <li>
+      Ementa: "Institui o Sistema Estadual de Ciência, Tecnologia e Inovação do Estado do Rio de Janeiro, na forma que menciona, e dá outras providências."
+    </li>
+  </ul>
   <div id="2023"><TextDivider>2023</TextDivider></div>
+  <ul class="date"><li>2 de Agosto</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14645.htm">É promulgada a Lei nº. 4.645</a>
+    </li>
+    <li>
+      Ementa: "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre a educação profissional e tecnológica e articular a educação profissional técnica de nível médio com programas de aprendizagem profissional, e a Lei nº 8.742, de 7 de dezembro de 1993, para dispor sobre isenção do cômputo de determinados rendimentos no cálculo da renda familiar per capita para efeitos da concessão do Benefício de Prestação Continuada (BPC)."
+    </li>
+    <li>
+      Altera a LDB para integrar a educação profissional técnica de nível médio com programas de aprendizagem profissional. Essa lei fortalece a integração entre ensino técnico e aprendizagem profissional e reconhece os itinerários contínuos de formação com base em eixos tecnológicos — uma grande evolução para a Educação Profissional e Tecnológica.
+    </li>
+    <li>
+      Art. 4º A União, em colaboração com os Estados e o Distrito Federal, no prazo de 2 (dois) anos, contado da data de publicação desta Lei, formulará e implementará política nacional de educação profissional e tecnológica que, articulada com o Plano Nacional de Educação, contemplará as seguintes ações, sem prejuízo de outras:
+
+      <br/>I - fomento à expansão da oferta de educação profissional e tecnológica em instituições públicas e privadas, consideradas as necessidades regionais;
+
+      <br/>II - estímulo à realização contínua de estudos e de projetos inovadores que articulem a oferta de cursos de educação profissional e tecnológica às necessidades do mundo do trabalho;
+
+      <br/>III - participação ativa do setor produtivo na formação e na empregabilidade dos egressos da educação profissional e tecnológica;
+
+      <br/>IV - articulação entre as instituições formadoras, o setor produtivo e os órgãos públicos responsáveis pela política de educação profissional e tecnológica;
+
+      <br/>V - integração curricular entre cursos e programas como forma de viabilizar itinerários formativos e trajetórias progressivas de formação profissional e tecnológica;
+
+      <br/>VI - fomento à capacitação digital na educação profissional e tecnológica, de forma a promover a especialização em tecnologias e aplicações digitais;
+
+      <br/>VII - atuação conjunta entre a Rede Federal de Educação Profissional, Científica e Tecnológica e as secretarias estaduais de educação ou os órgãos equivalentes responsáveis pela formação profissional e tecnológica;
+
+      <br/>VIII - instituição de instância tripartite de governança da política e de suas ações, com representação paritária dos gestores da educação, das instituições formadoras e do setor produtivo.
+    </li>
+  </ul>
   <div id="2025"><TextDivider>2025</TextDivider></div>
+  <ul class="date"><li>28 de Agosto</li></ul>
+  <ul>
+    <li>
+      <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12603-28-agosto-2025-797897-publicacaooriginal-176241-pe.html">É promulgado o Decreto nº. 12.603</a>
+    </li>
+    <li>
+      Ementa: "Institui a Política Nacional de Educação Profissional e Tecnológica - PNEPT, regulamenta o art. 4º da Lei nº 14.645, de 2 de agosto de 2023, e institui o Sistema Nacional de Avaliação da Educação Profissional e Tecnológica - SINAEPT."
+    </li>
+  </ul>
 </Linha>
+<div class="space" />
+<Divider />
+<div class="footer">
+  <div class="fide">Em respeito à fidedignidade das fontes documentais e hemerográficas, todos os títulos, ementas e legendas originais foram transcritos preservando a grafia vigente à época de sua produção.</div>
+  <div class="colab">Colabore com a Memória do Campus Quintino Bocaiúva</div>
+  <div class="call">Você é ex-aluno(a), servidor(a), docente ou morador(a) de Quintino Bocaiúva e possui fotografias antigas, documentos ou relatos sobre a história do local? Envie seu depoimento, material, dúvida ou sugestão pelo e-mail <a href="mailto:isabelacoelhomachado+cpq@gmail.com">isabelacoelhomachado+cqb@gmail.com</a> para contribuir com a preservação e ampliação contínua deste acervo digital.</div>
+</div>
+<div class="space" />
