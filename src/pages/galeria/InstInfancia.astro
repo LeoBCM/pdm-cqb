@@ -1,0 +1,27 @@
+---
+import Galeria from '../../layouts/Galeria.astro'
+import { Image } from 'astro:assets'
+import Infancia from '../../assets/galeria/InstProtAssistInfancia.png'
+import Infancia2 from '../../assets/galeria/InstProtAssistInfancia2.png'
+import Infancia3 from '../../assets/galeria/InstProtAssistInfancia3.png'
+---
+<Galeria>
+  <h2>Estação Dr. Frontin (atual Quintino Bocaiúva), circa 1904</h2>
+  <div class="grid">
+    <figure>
+      <Image src={Infancia} alt="" />
+      <figcaption>Fonte: VAZ, Franco. 1905.</figcaption>
+      <div class="desc">“Fig.7 – Grupo de idiotas, cretinos, surdos-mudos, etc., matriculados na secção de orthophrenopedia do Instituto de Protecção e Assistencia á Infancia do Rio de Janeiro, para ali receberem a educação conveniente.”</div>
+    </figure>
+    <figure>
+      <Image src={Infancia2} alt="" />
+      <figcaption>Fonte: VAZ, Franco. 1905.</figcaption>
+      <div class="desc">"Fig.8 - Um grupo de menores recolhidos á Casa de Detenção".</div>
+    </figure>
+    <figure>
+      <Image src={Infancia3} alt="" />
+      <figcaption>Fonte: VAZ, Franco. 1905.</figcaption>
+      <div class="desc">"Fig.9 - Os mesmos menores a figura 8, dispersos pelo pateo do estabelecimento".</div>
+    </figure>
+  </div>
+</Galeria>

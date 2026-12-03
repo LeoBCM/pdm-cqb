@@ -1,0 +1,13 @@
+---
+import Galeria from '../../layouts/Galeria.astro'
+import { Image } from 'astro:assets'
+import Frontin from '../../assets/galeria/1904estacaofrontin.jpg'
+---
+<Galeria>
+  <h2>Estação Dr. Frontin (atual Quintino Bocaiúva), circa 1904</h2>
+  <figure>
+    <Image src={Frontin} alt="" />
+    <figcaption>Autor: Augusto Malta, circa 1904. Fonte: <a href="https://www.facebook.com/madureiraontemehoje" target="_blank">Madureira: Ontem & Hoje</a>, 2026a.</figcaption>
+  </figure>
+  <div class="desc">À esquerda, entre as árvores, a residência de Quintino Bocaiúva, na Rua Goiás nº 990. À direita, espaço doado por José de Albuquerque Barbosa (então proprietário da Fazenda da Bica) à municipalidade: “uma praça que então se denominou Quintino Bocayúva” (Folhinhas, A Notícia, 1902, p.2). Na parte central da imagem, margeando a linha férrea, hoje existe a Rua Elias da Silva, pelo outro lado da linha, temos a Rua Goiás.</div>
+</Galeria>

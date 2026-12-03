@@ -1,0 +1,79 @@
+---
+import Base from "../../layouts/Base.astro";
+import { Image } from "astro:assets";
+import Frontin from "../../assets/galeria/1904estacaofrontin.jpg";
+import Infancia from "../../assets/galeria/InstProtAssistInfancia.png";
+import Policiamento from "../../assets/galeria/Policiamento.png";
+import Presi from "../../assets/galeria/Presidente1910.png";
+import Morre from "../../assets/galeria/MorreQuint2.png";
+---
+
+<style>
+  div {
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+  .galeria {
+    margin-top: 2%;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 2% 2%;
+  }
+  figcaption {
+    margin-top: 1%;
+    text-align: center;
+  }
+</style>
+<Base>
+  <h1>Galeria</h1>
+  <h2>Introdução</h2>
+  <div>
+    Esta é uma galeria de imagens relacionadas ao Campus Quintino Bocaiúva.{" "}
+    <br />
+    Selecione as imagens abaixo para aumentá-las e ler suas descrições.
+  </div>
+  <div class="galeria">
+    <figure>
+      <a href="./galeria/EstacaoDrFrontin1904">
+        <Image src={Frontin} alt="" />
+      </a>
+      <figcaption>
+        Estação Dr. Frontin (atual Quintino Bocaiúva), circa 1904
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="./galeria/InstInfancia">
+        <Image src={Infancia} alt="" />
+      </a>
+      <figcaption>
+        Crianças no Instituto de Proteção e Assistência à Infância do Rio de
+        Janeiro
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="./galeria/Policiamento1909">
+        <Image src={Policiamento} alt="" />
+      </a>
+      <figcaption>
+        Remodelação do Policiamento do Rio de Janeiro, 1909
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="./galeria/Presidente1910">
+        <Image src={Presi} alt="" />
+      </a>
+      <figcaption>
+        Visita do presidente e formatura na Escola Quinze de Novembro,
+        31/07/1910
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="./galeria/MorreQuintinoBocayuva">
+        <Image src={Morre} alt="" />
+      </a>
+      <figcaption>
+        Morre Quintino Bocayuva, Gazeta de Notícias, 13/07/1912
+      </figcaption>
+    </figure>
+  </div>
+</Base>

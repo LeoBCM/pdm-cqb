@@ -1,0 +1,53 @@
+---
+import Galeria from "../../layouts/Galeria.astro";
+import { Image } from "astro:assets";
+import Morre from "../../assets/galeria/MorreQuint.png";
+import Morre2 from "../../assets/galeria/MorreQuint2.png";
+import Morre3 from "../../assets/galeria/MorreQuint3.png";
+import Morre4 from "../../assets/galeria/MorreQuint4.png";
+---
+
+<style>
+  img {
+    width: 30vw;
+  }
+</style>
+
+<Galeria>
+  <h2>Morre Quintino Bocayuva, Gazeta de Notícias, 13/07/1912</h2>
+  <figure>
+    <Image style="width: 80vw;" src={Morre} alt="" />
+    <figcaption>Fonte: Gazeta de Notícias, 1912. p.2.</figcaption>
+    <div class="desc">
+      "O cadaver foi transportado da estação de Frontin para o cemiterio de
+      Jacarépaguá - As homenagens - Corôas - Uma multidão acompanha o Patriarcha
+      da Republica á ultima morada."
+    </div>
+  </figure>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2% 2%; margin-left: 2%; margin-right: 2%; justify-content: space-around; justify-items: center;">
+    <figure>
+      <Image src={Morre2} alt="" />
+      <figcaption>Fonte: Gazeta de Notícias, 1912. p.2.</figcaption>
+      <div class="desc">
+        "Em Cascadura - Um aspecto do transporte do feretro do trem especial
+        para o coche funebre"
+      </div>
+    </figure>
+    <figure>
+      <Image src={Morre3} alt="" />
+      <figcaption>Fonte: Gazeta de Notícias, 1912. p.2.</figcaption>
+      <div class="desc">
+        "Em Cascadura - o modesto coche funebre partindo com enorme
+        acompanhamento para Jacarépaguá"
+      </div>
+    </figure>
+    <figure>
+      <Image src={Morre4} alt="" />
+      <figcaption>Fonte: Gazeta de Notícias, 1912. p.2.</figcaption>
+      <div class="desc">
+        "No Cemiterio de Jacarépaguá - A multidão á beira da cova rasa que tinha
+        de encerrar o cadaver do velho democrata"
+      </div>
+    </figure>
+  </div>
+</Galeria>
